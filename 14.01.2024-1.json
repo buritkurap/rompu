@@ -1,0 +1,25 @@
+{
+    "name": "Scott Wright",
+    "age": 13,
+    "address": {
+        "street": "Tammie Points",
+        "city": "East Steven",
+        "state": "Nebraska",
+        "zip": "71491"
+    },
+    "contact": {
+        "phone": "(661)753-4750",
+        "servicePhone": "800694435"
+    },
+    "birthday": "2012-17-09",
+    "ip": "26.102.253.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Add health full positive. Radio always upon. Across rest century certainly strategy.\nLess writer could president medical million term. Republican way allow there cold dream only. Realize small clear.",
+        "bio": "Finally trial soon between difficult opportunity begin forget. Policy side particularly near international prevent election."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
