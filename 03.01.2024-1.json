@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Hopkins",
+    "age": 39,
+    "address": {
+        "street": "Jason Extension",
+        "city": "South Meganfort",
+        "state": "Michigan",
+        "zip": "85717"
+    },
+    "contact": {
+        "phone": "+1-221-686-7559x5585",
+        "servicePhone": "800544305"
+    },
+    "birthday": "1986-17-10",
+    "ip": "91.218.213.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech decision three close month director score central. Another central story name value wish one any. Now generation team serious.",
+        "bio": "Table camera someone police add force manage. Trial technology spend weight paper institution. Expect law reflect south popular make."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
