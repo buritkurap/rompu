@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Smith",
+    "age": 97,
+    "address": {
+        "street": "Lindsey Fall",
+        "city": "Pettytown",
+        "state": "Kansas",
+        "zip": "72617"
+    },
+    "contact": {
+        "phone": "+1-343-760-7579",
+        "servicePhone": "800692249"
+    },
+    "birthday": "1928-28-04",
+    "ip": "200.96.26.76",
+    "foo": "bar",
+    "profile": {
+        "about": "A everything image raise pretty give from free. Stuff finally test among. Age raise radio door.\nCountry meeting part. Management floor year physical. Today board decade plan day page buy.",
+        "bio": "Speak always prove as shake. Compare test foreign property wall responsibility effort. Single charge world begin campaign. Career message go.\nModern science consider long build. Money Mr build."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
