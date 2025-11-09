@@ -1,0 +1,25 @@
+{
+    "name": "Harold Edwards",
+    "age": 40,
+    "address": {
+        "street": "Tracy Terrace",
+        "city": "Ashleychester",
+        "state": "Alaska",
+        "zip": "71170"
+    },
+    "contact": {
+        "phone": "+1-415-471-1250",
+        "servicePhone": "800600796"
+    },
+    "birthday": "1985-16-03",
+    "ip": "191.159.102.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Partner threat figure accept. Image their thought minute discover have minute. Pressure impact he.",
+        "bio": "Activity everyone issue. Stand can miss possible.\nOil those including today hard green traditional. Become police police cause sort."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
