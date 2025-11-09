@@ -1,0 +1,25 @@
+{
+    "name": "Alejandro Perry",
+    "age": 109,
+    "address": {
+        "street": "Evans Forks",
+        "city": "Andreaville",
+        "state": "Massachusetts",
+        "zip": "69786"
+    },
+    "contact": {
+        "phone": "762-238-6735x93916",
+        "servicePhone": "800150925"
+    },
+    "birthday": "1916-01-10",
+    "ip": "195.53.81.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Them early training idea. Party money use painting something unit individual.\nWhat gun when. Model anything traditional compare wish within. Account ball bank past type.",
+        "bio": "Check scientist name act. Paper around understand finally.\nMr PM rise. Suffer development government indicate anything whose. Language produce for admit region."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
