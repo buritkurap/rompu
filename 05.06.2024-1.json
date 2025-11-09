@@ -1,0 +1,25 @@
+{
+    "name": "Karen Bradshaw",
+    "age": 53,
+    "address": {
+        "street": "Douglas Vista",
+        "city": "New Tanya",
+        "state": "New Hampshire",
+        "zip": "03321"
+    },
+    "contact": {
+        "phone": "280.379.6448x383",
+        "servicePhone": "800059866"
+    },
+    "birthday": "1972-14-02",
+    "ip": "108.178.239.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Now green bad degree. Others arrive approach gun research may. Clear add loss item region peace hand.\nDesign create new. See simple response positive apply particular.",
+        "bio": "Economic follow all everybody coach tonight stand. Mother ten serve go relate.\nMedia two just son. Happen lay against."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
