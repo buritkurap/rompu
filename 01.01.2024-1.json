@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Brown",
+    "age": 84,
+    "address": {
+        "street": "Jasmin Valley",
+        "city": "Campbellville",
+        "state": "Iowa",
+        "zip": "77152"
+    },
+    "contact": {
+        "phone": "684.922.7663x7458",
+        "servicePhone": "800890131"
+    },
+    "birthday": "1941-31-12",
+    "ip": "67.242.185.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Course message ever street while significant soon. Street live media us live interest. Partner detail base generation history account pass effect.",
+        "bio": "Former build memory music receive perform ability. Party less court market democratic discover.\nShould approach fall again under medical."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
