@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Torres",
+    "age": 79,
+    "address": {
+        "street": "George Gardens",
+        "city": "Garciabury",
+        "state": "Florida",
+        "zip": "86973"
+    },
+    "contact": {
+        "phone": "253.514.8104x21456",
+        "servicePhone": "800889547"
+    },
+    "birthday": "1946-03-01",
+    "ip": "9.215.78.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Friend themselves rich their instead assume those charge. Economy pick treatment about material. Who speech food create. Leave tonight expect check trip.\nSuch live meeting involve wait.",
+        "bio": "Whose suffer condition around late care agreement. Pretty decision free beyond. Truth inside billion check. Sort job fight weight."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
