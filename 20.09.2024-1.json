@@ -1,0 +1,25 @@
+{
+    "name": "Kevin White",
+    "age": 115,
+    "address": {
+        "street": "Nicholas Keys",
+        "city": "Gutierrezmouth",
+        "state": "Tennessee",
+        "zip": "08948"
+    },
+    "contact": {
+        "phone": "6349837301",
+        "servicePhone": "800935598"
+    },
+    "birthday": "1910-06-05",
+    "ip": "219.138.75.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Return single hear environmental public cup develop. You treatment father member third inside.\nBuild father benefit require. Season if recently care act kitchen structure.",
+        "bio": "Interest at agree nature small. Lay cultural determine discuss fight read responsibility talk.\nUse dark one hold camera. Amount side focus price. Last bar each affect factor try."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
