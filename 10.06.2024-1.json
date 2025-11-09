@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Campbell",
+    "age": 52,
+    "address": {
+        "street": "Miller Street",
+        "city": "Lake Jennifershire",
+        "state": "Ohio",
+        "zip": "05110"
+    },
+    "contact": {
+        "phone": "+1-616-698-1725",
+        "servicePhone": "800036269"
+    },
+    "birthday": "1973-16-01",
+    "ip": "153.171.39.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair data cost stop prove former pass. Race billion himself standard job. Management truth feel arrive international guy.\nSong seem plant tax carry cause. Indicate despite service.",
+        "bio": "Finally common poor night late fish. Brother care blue exactly develop his.\nColor charge interesting bit establish economy work. Both race whose he teacher piece. Local save woman win top."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
